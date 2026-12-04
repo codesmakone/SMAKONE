@@ -56,7 +56,7 @@ const SAPxSMS = () => {
       imgStage={stageview_image}
       dir_merch="https://bit.ly/POMERCHSAPXSNM2"
       dir_ticket="https://tickets.smakone.org"
-      dir="/kegiatan/KR1ZA"
+      dir="/kegiatan/soc"
     />
   );
 };

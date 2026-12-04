@@ -37,6 +37,7 @@ import Literasi25 from "./Pages/Osis/ListKepanitiaan/literasi25.js";
 import Tedx25 from "./Pages/Osis/ListKepanitiaan/tedx25.js";
 import Tedxs25 from "./Pages/Osis/ListKepanitiaan/tedxs.js";
 import Osis26 from "./Pages/Osis/ListKepanitiaan/osis26.js";
+import Osis27 from "./Pages/Osis/ListKepanitiaan/osis27.js";
 import CodeOne26 from "./Pages/Osis/ListKepanitiaan/codeone2026.js";
 import KrizaEsport26 from "./Pages/Osis/ListKepanitiaan/krizaEsport26.js";
 import Mono2026 from "./Pages/Osis/ListKepanitiaan/monograph2026.js";
@@ -207,6 +208,7 @@ function App() {
         <Route path="/OSIS/TEDx2025" element={<Tedx25 />} />
         <Route path="/OSIS/TEDx2025-StudentSpeaker" element={<Tedxs25 />} />
         <Route path="/OSIS/Osis2026" element={<Osis26 />} />
+        <Route path="/OSIS/PengumumanOsis2027" element={<Osis27 />} />
         {/* OSIS */}
         <Route path="/OSIS" element={<Osis />} />
         <Route path="/OSIS/bph" element={<BPH />} />
